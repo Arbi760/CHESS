@@ -1,0 +1,5 @@
+{
+  "name": "LocalChess Pro",
+  "description": "A professional-grade chess application with local and network multiplayer, move history, and Material 3 themes.",
+  "requestFramePermissions": []
+}
